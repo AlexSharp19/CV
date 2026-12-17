@@ -49,7 +49,11 @@ $htmlContent = @"
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Curriculum Vitae - Alex</title>
+    <title>Alexis Saleme | Backend Developer .NET - CV</title>
+    <meta name="description" content="CV de Alexis Saleme, Backend Developer .NET (C#, ASP.NET Core, microservicios, Azure Service Bus, SQL Server).">
+    <meta property="og:title" content="Alexis Saleme | Backend Developer .NET">
+    <meta property="og:description" content="C# · ASP.NET Core · Microservicios · Azure · SQL Server. CV en español e inglés, con descarga en PDF.">
+    <meta property="og:type" content="profile">
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -86,17 +90,27 @@ $htmlContent = @"
             transform: translateY(-2px);
         }
         .btn:active { transform: translateY(0); }
+        .role { color: #512bd4; font-weight: 600; margin-bottom: 1.5rem; }
+        .stack { color: #7f8c8d; font-weight: 400; font-size: 0.9rem; }
+        .grid { grid-template-columns: 1fr 1fr; }
+        .links { margin-top: 1.5rem; font-size: 0.9rem; }
+        .links a { color: #0078d4; text-decoration: none; }
         .btn-pdf { background-color: #5c2d91; }
         .btn-pdf:hover { background-color: #44206d; }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Curriculum Vitae</h1>
+        <h1>Alexis Saleme</h1>
+        <p class="role">Backend Developer .NET<br><span class="stack">C# · ASP.NET Core · Microservicios · Azure · SQL Server</span></p>
         <p>Select the language of the CV you wish to view:<br>
 		Selecciona el idioma del CV que deseas visualizar:</p>
         <div class="grid">
             $botonesHtml
+        </div>
+        <div class="links">
+            <a href="https://www.linkedin.com/in/alexsharp19">LinkedIn</a> ·
+            <a href="https://github.com/AlexSharp19">GitHub</a>
         </div>
     </div>
 </body>

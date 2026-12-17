@@ -1,0 +1,245 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+# Tip de impacto: donde puedas, sumá números reales a los logros (mensajes/día procesados,
+# % de mejora en tiempos de respuesta, cantidad de servicios/integraciones, usuarios, etc.).
+cv:
+  name: Alexis Saleme
+  headline: Backend Developer .NET | C# · ASP.NET Core · Microservicios · Azure
+  location: Argentina
+  email: alexis.sql.19@gmail.com
+  social_networks:
+    - network: LinkedIn
+      username: alexsharp19
+    - network: GitHub
+      username: AlexSharp19
+  sections:
+    resumen_profesional:
+      - >
+        Backend Developer con más de 5 años de experiencia en el ecosistema **.NET**, diseñando APIs REST,
+        microservicios y Worker Services para sistemas distribuidos e integraciones empresariales
+        (sector seguros, sector público y logística). Experiencia en mensajería asincrónica y
+        arquitecturas orientadas a eventos con **Azure Service Bus**, modelado y optimización de bases de datos
+        **SQL Server**, y modernización de sistemas legacy (Web Forms, WinForms, VB.NET) hacia .NET moderno.
+        Incorporo desarrollo asistido por IA y agentes (Codex, Cursor, Antigravity, LLMs) para acelerar
+        el análisis de código legacy, la refactorización y la automatización técnica.
+    experiencia:
+      - company: PlanIT
+        position: .NET Developer
+        location: Cliente - Galicia Seguros
+        start_date: 2025-07
+        end_date: present
+        summary: '*.NET 8, ASP.NET Core, Azure Service Bus, Azure Blob Storage, Redis, SQL Server, CRM Dynamics*'
+        highlights:
+          - Diseño y desarrollo de APIs y microservicios en **.NET 8** para la integración y comunicación entre sistemas empresariales distribuidos.
+          - Desarrollo de **Worker Services** que consumen de forma continua tópicos de **Azure Service Bus**, procesando, transformando y distribuyendo mensajes hacia sistemas internos y plataformas de negocio.
+          - Migración y modernización de aplicaciones legacy, integrándolas con **CRM Dynamics** mediante mensajería asincrónica.
+          - Diseño de integraciones entre core systems legacy, CRM y servicios backend con **arquitecturas orientadas a eventos** y patrones de comunicación distribuida.
+          - Implementación de soluciones cloud-native con **Redis** (caching), **Azure Blob Storage** y SQL Server para procesamiento distribuido.
+          - Uso de herramientas de IA y agentes (Codex, Antigravity) para análisis de código legacy, refactorización y automatización técnica.
+      - company: Dicsys
+        position: .NET Developer
+        location: Argentina
+        start_date: 2023-06
+        end_date: 2025-07
+        summary: '*ASP.NET Core, Entity Framework Core, Node.js, NestJS, SQL Server, MySQL, AWS*'
+        highlights:
+          - Desarrollo y optimización de APIs RESTful con **ASP.NET Core** y **Entity Framework Core**.
+          - Diseño e implementación de **microservicios** en C# para arquitecturas distribuidas.
+          - Modelado de bases de datos relacionales en SQL Server y MySQL.
+          - Participación activa en code reviews y documentación técnica, en equipos Scrum.
+      - company: Ministerio de Justicia
+        position: .NET Developer
+        location: Argentina
+        start_date: 2022-07
+        end_date: 2024-07
+        summary: '*ASP.NET Core, Dapper, SQL Server, Azure, Azure DevOps*'
+        highlights:
+          - Desarrollo y optimización de APIs RESTful con **ASP.NET Core** y **Dapper**.
+          - Creación y optimización de consultas SQL de alto rendimiento en **SQL Server**.
+      - company: Intec Software
+        position: .NET Developer
+        location: Argentina
+        start_date: 2022-08
+        end_date: 2023-06
+        summary: '*ASP.NET Core, Entity Framework Core, SQL Server, IIS, GitLab*'
+        highlights:
+          - Desarrollo y optimización de APIs RESTful con **ASP.NET Core** y **Entity Framework Core**.
+          - Creación y optimización de consultas SQL en SQL Server.
+          - Configuración y administración de **IIS** para entornos de prueba y producción.
+      - company: Pi Sobre Dos
+        position: C# .NET Developer
+        location: Argentina
+        start_date: 2022-02
+        end_date: 2022-08
+        summary: '*C#, .NET, SVN, Jira*'
+      - company: GLOBALTECH Software Logístico
+        position: Software Developer
+        location: Argentina
+        start_date: 2021-05
+        end_date: 2022-02
+        summary: '*VB6, VB.NET, C#, SQL Server, SVN*'
+        highlights:
+          - Mantenimiento y evolución de software logístico sobre VB6, VB.NET y C# con SQL Server.
+    educacion:
+      - institution: Universidad Tecnológica Nacional (UTN)
+        area: Técnico Universitario en Programación
+        end_date: 2017
+    skills:
+      - label: Lenguajes
+        details: C#, SQL, VB.NET, JavaScript, TypeScript, Java, C/C++
+      - label: Backend .NET
+        details: .NET 8, ASP.NET Core Web API, Worker Services, Entity Framework Core, Dapper, LINQ, Web Forms, WinForms
+      - label: Arquitectura y Patrones
+        details: Microservicios, APIs REST, Arquitectura orientada a eventos, Mensajería asincrónica, Programación en capas, Integración de sistemas, Modernización de legacy
+      - label: Cloud y Mensajería
+        details: Azure (Service Bus, Blob Storage), AWS, Redis
+      - label: Bases de Datos
+        details: SQL Server, MySQL, Oracle, MongoDB, Redis
+      - label: Otros Backend
+        details: Node.js, NestJS, TypeORM
+      - label: IA aplicada al desarrollo
+        details: Agentes de IA, integración de LLMs (GPT, Claude, Gemini), Codex, Cursor, Antigravity
+      - label: Herramientas y Metodologías
+        details: Git, Azure DevOps, Azure Repos, GitLab, SVN, Jira, IIS, Scrum
+    certificaciones:
+      - bullet: Developing on AWS (AWS)
+      - bullet: Power BI
+      - bullet: Alkemy Labs
+    idiomas:
+      - label: Español
+        details: Nativo
+      - label: Inglés
+        details: Competencia básica profesional (Limited Working Proficiency)
+design:
+  theme: classic
+  page:
+    size: us-letter
+    top_margin: 0.7in
+    bottom_margin: 0.7in
+    left_margin: 0.7in
+    right_margin: 0.7in
+    show_footer: true
+    show_top_note: true
+  colors:
+    body: rgb(0, 0, 0)
+    name: rgb(0, 79, 144)
+    headline: rgb(0, 79, 144)
+    connections: rgb(0, 79, 144)
+    section_titles: rgb(0, 79, 144)
+    links: rgb(0, 79, 144)
+    footer: rgb(128, 128, 128)
+    top_note: rgb(128, 128, 128)
+  typography:
+    line_spacing: 0.6em
+    alignment: justified
+    date_and_location_column_alignment: right
+    font_family:
+      body: Source Sans 3
+      name: Source Sans 3
+      headline: Source Sans 3
+      connections: Source Sans 3
+      section_titles: Source Sans 3
+    font_size:
+      body: 10pt
+      name: 30pt
+      headline: 10pt
+      connections: 10pt
+      section_titles: 1.4em
+    small_caps:
+      name: false
+      headline: false
+      connections: false
+      section_titles: false
+    bold:
+      name: true
+      headline: false
+      connections: false
+      section_titles: true
+  links:
+    underline: false
+    show_external_link_icon: false
+  header:
+    alignment: center
+    photo_width: 3.5cm
+    photo_position: left
+    photo_space_left: 0.4cm
+    photo_space_right: 0.4cm
+    space_below_name: 0.7cm
+    space_below_headline: 0.7cm
+    space_below_connections: 0.7cm
+    connections:
+      phone_number_format: national
+      hyperlink: true
+      show_icons: true
+      display_urls_instead_of_usernames: false
+      separator: ''
+      space_between_connections: 0.5cm
+  section_titles:
+    type: with_partial_line
+    line_thickness: 0.5pt
+    space_above: 0.5cm
+    space_below: 0.3cm
+  sections:
+    allow_page_break: true
+    space_between_regular_entries: 1.2em
+    space_between_text_based_entries: 0.3em
+    show_time_spans_in:
+      - experiencia
+  entries:
+    date_and_location_width: 4.15cm
+    side_space: 0.2cm
+    space_between_columns: 0.1cm
+    allow_page_break: false
+    short_second_row: true
+    degree_width: 1cm
+    summary:
+      space_above: 0cm
+      space_left: 0cm
+    highlights:
+      bullet: •
+      nested_bullet: •
+      space_left: 0.15cm
+      space_above: 0cm
+      space_between_items: 0cm
+      space_between_bullet_and_text: 0.5em
+  templates:
+    footer: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
+    top_note: '*LAST_UPDATED CURRENT_DATE*'
+    single_date: MONTH_ABBREVIATION YEAR
+    date_range: START_DATE – END_DATE
+    time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+    one_line_entry:
+      main_column: '**LABEL:** DETAILS'
+    education_entry:
+      main_column: |-
+        **INSTITUTION**, AREA
+        SUMMARY
+        HIGHLIGHTS
+      degree_column: '**DEGREE**'
+      date_and_location_column: |-
+        LOCATION
+        DATE
+    normal_entry:
+      main_column: |-
+        **NAME**
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: |-
+        LOCATION
+        DATE
+    experience_entry:
+      main_column: |-
+        **COMPANY**, POSITION
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: |-
+        LOCATION
+        DATE
+    publication_entry:
+      main_column: |-
+        **TITLE**
+        SUMMARY
+        AUTHORS
+        URL (JOURNAL)
+      date_and_location_column: DATE
+locale:
+  language: spanish
