@@ -221,4 +221,3 @@ __marimo__/
 # Salidas generadas por generate.ps1 (se construyen en GitHub Actions)
 .static/
 spa/
-eng/
