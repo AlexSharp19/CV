@@ -136,10 +136,10 @@ design:
       connections: Source Sans 3
       section_titles: Source Sans 3
     font_size:
-      body: 10pt
+      body: 11pt
       name: 30pt
-      headline: 10pt
-      connections: 10pt
+      headline: 11pt
+      connections: 11pt
       section_titles: 1.4em
     small_caps:
       name: false
