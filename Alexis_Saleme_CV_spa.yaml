@@ -190,8 +190,8 @@ design:
       bullet: •
       nested_bullet: •
       space_left: 0.15cm
-      space_above: 0cm
-      space_between_items: 0cm
+      space_above: 0.15cm
+      space_between_items: 0.25cm
       space_between_bullet_and_text: 0.5em
   templates:
     footer: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
