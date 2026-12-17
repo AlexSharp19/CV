@@ -24,7 +24,7 @@ cv:
       - label: IA y Agentes
         details: Claude Code, Codex, Antigravity
       - label: Backend
-        details: C#, ASP.NET / ASP.NET Core, .NET 8, Worker Services, C/C++, Java, Node.js, NestJS
+        details: C#, ASP.NET / ASP.NET Core, .NET 8 / .NET 10, Worker Services, C/C++, Java, Node.js, NestJS
       - label: Frontend
         details: HTML, CSS, Bootstrap, Ajax, JavaScript
       - label: Bases de Datos | ORMs
@@ -37,9 +37,9 @@ cv:
         location: Cliente - Galicia Seguros
         start_date: 2025-07
         end_date: present
-        summary: '*.NET 8 · ASP.NET Core · Azure Service Bus · Azure Blob Storage · Redis · SQL Server · CRM Dynamics*'
+        summary: '*.NET 8 · .NET 10 · ASP.NET Core · Azure Service Bus · Azure Blob Storage · Redis · SQL Server · CRM Dynamics*'
         highlights:
-          - Diseño y desarrollo APIs y microservicios en **.NET 8** que integran sistemas empresariales distribuidos.
+          - Diseño y desarrollo APIs y microservicios en **.NET 8 y .NET 10** que integran sistemas empresariales distribuidos.
           - Desarrollo **Worker Services** que consumen de forma continua tópicos de **Azure Service Bus**, transformando y distribuyendo mensajes hacia sistemas internos y plataformas de negocio.
           - Modernizo aplicaciones legacy y las integro con **CRM Dynamics** mediante mensajería asincrónica y **arquitecturas orientadas a eventos**.
           - Implemento caching con **Redis** y almacenamiento en **Azure Blob Storage** y SQL Server para procesamiento distribuido.
