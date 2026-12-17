@@ -10,7 +10,7 @@
 👉 **[Descargar PDF](https://alexsharp19.github.io/CV/Alexis_Saleme_CV.pdf)**
 
 ## 🛠️ Cómo funciona
-1. **Datos en YAML**: `Alexis_Saleme_CV_spa.yaml` contiene toda la información, versionada en Git. La versión en inglés está en `borradores/` para activarla más adelante.
+1. **Datos en YAML**: `Alexis_Saleme_CV_spa.yaml` contiene toda la información, versionada en Git.
 2. **Generación**: `generate.ps1` usa `rendercv` para crear el PDF, una imagen por página, versiones HTML/Markdown y el `index.html` con botón de descarga.
 3. **CI/CD**: cada `push` a `main` ejecuta el workflow, genera todo y lo despliega en GitHub Pages.
 
@@ -22,7 +22,6 @@ pip install "rendercv[full]==2.8"
 
 ## 📂 Estructura
 * `/Alexis_Saleme_CV_spa.yaml`: datos del CV.
-* `/borradores/`: versión en inglés (no se publica).
 * `/generate.ps1`: generación del PDF, imágenes y sitio.
 * `/.github/workflows/static.yml`: build y despliegue a GitHub Pages.
 
