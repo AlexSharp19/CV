@@ -33,9 +33,11 @@ jobs:
       - name: Generate CV (PDF, MD, HTML)
         shell: pwsh
         run: ./generate.ps1
-      - name: Copy PDFs to site
-        run: |
-          for lang in spa eng; do cp "$lang/cv.pdf" ".static/cv_$lang.pdf"; done
+      - name: Upload PDF (descargable desde la ejecución)
+        uses: actions/upload-artifact@v4
+        with:
+          name: CV-PDF
+          path: .static/*.pdf
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

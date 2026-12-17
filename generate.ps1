@@ -1,46 +1,32 @@
-# Obtener todos los archivos .yaml en la carpeta actual
-$archivosYaml = Get-ChildItem -Filter *_CV_*.yaml
+# Genera el CV (PDF, imágenes PNG, HTML y Markdown) y el sitio estático en .static/
+# Uso: pip install "rendercv[full]==2.8"; ./generate.ps1
+$ErrorActionPreference = "Stop"
 
-# Lista para guardar los idiomas procesados y generar los botones después
-$idiomasProcesados = New-Object System.Collections.Generic.List[string]
+$yaml    = "Alexis_Saleme_CV_spa.yaml"
+$pdfName = "Alexis_Saleme_CV.pdf"
 
-foreach ($archivo in $archivosYaml) {
-    $partes = $archivo.BaseName -split "_"
-    $lang = $partes[-1]
-    $idiomasProcesados.Add($lang)
+# Limpiar y crear carpetas de salida
+if (Test-Path ".static") { Remove-Item ".static" -Recurse -Force }
+New-Item -ItemType Directory -Path ".static", "spa" -Force | Out-Null
 
-    Write-Host "------------------------------------------------" -ForegroundColor Green
-    Write-Host "Procesando: $($archivo.Name)" -ForegroundColor Cyan
-    Write-Host "Idioma detectado: $lang" -ForegroundColor Yellow
+Write-Host "Generando CV desde $yaml..." -ForegroundColor Cyan
+rendercv render $yaml `
+    -pdf "./.static/$pdfName" `
+    -png "./.static/cv.png" `
+    -html "./.static/cv-texto.html" `
+    -md "./spa/cv.md"
+if ($LASTEXITCODE -ne 0) { throw "RenderCV falló" }
 
-    if (-not (Test-Path -Path $lang)) {
-        New-Item -ItemType Directory -Path $lang -Force | Out-Null
-    }
+# Copia local del PDF para quien genere en su PC
+Copy-Item "./.static/$pdfName" "./spa/cv.pdf" -Force
 
-    # Asegurar que la carpeta .static existe
-    if (-not (Test-Path -Path ".static")) {
-        New-Item -ItemType Directory -Path ".static" -Force | Out-Null
-    }
-
-    rendercv render "$($archivo.Name)" `
-        -pdf "./$lang/cv.pdf" `
-        -md "./$lang/cv.md" `
-        -html "./.static/$lang.html" `
-        -nopng
-}
-
-# --- GENERACIÓN DEL INDEX.HTML ---
-Write-Host "Generando index.html en .static..." -ForegroundColor Magenta
-
-$botonesHtml = ""
-foreach ($l in $idiomasProcesados) {
-    # Mapeo simple para mostrar nombres más lindos que solo "spa" o "eng"
-    $label = $l.ToUpper()
-    if ($l -eq "spa") { $label = "Español" }
-    if ($l -eq "eng") { $label = "English" }
-    
-    $botonesHtml += "<a href='./$l.html' class='btn'>$label</a>`n"
-    $botonesHtml += "<a href='./cv_$l.pdf' class='btn btn-pdf'>$label (PDF)</a>`n"
+# Una imagen por página del PDF (cv_1.png, cv_2.png, ...)
+$paginas = Get-ChildItem ".static" -Filter "cv_*.png" | Sort-Object { [int]($_.BaseName -replace '\D', '') }
+$imagenesHtml = ""
+$n = 1
+foreach ($p in $paginas) {
+    $imagenesHtml += "        <img src='./$($p.Name)' alt='CV de Alexis Saleme - página $n' class='page'>`n"
+    $n++
 }
 
 $htmlContent = @"
@@ -52,72 +38,78 @@ $htmlContent = @"
     <title>Alexis Saleme | Backend Developer .NET - CV</title>
     <meta name="description" content="CV de Alexis Saleme, Backend Developer .NET (C#, ASP.NET Core, microservicios, Azure Service Bus, SQL Server).">
     <meta property="og:title" content="Alexis Saleme | Backend Developer .NET">
-    <meta property="og:description" content="C# · ASP.NET Core · Microservicios · Azure · SQL Server. CV en español e inglés, con descarga en PDF.">
+    <meta property="og:description" content="C# · ASP.NET Core · Microservicios · Azure · SQL Server. Descargá el CV en PDF.">
     <meta property="og:type" content="profile">
+    <meta property="og:image" content="https://alexsharp19.github.io/CV/cv_1.png">
     <style>
+        * { box-sizing: border-box; }
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f7f9;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
+            background-color: #eef1f5;
             margin: 0;
+            color: #2c3e50;
         }
-        .container {
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
             background: white;
-            padding: 2rem;
-            border-radius: 12px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-            text-align: center;
-            max-width: 400px;
-            width: 90%;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            padding: 0.9rem 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            align-items: center;
+            justify-content: space-between;
         }
-        h1 { color: #2c3e50; margin-bottom: 0.5rem; }
-        p { color: #7f8c8d; margin-bottom: 2rem; }
-        .grid { display: grid; gap: 1rem; }
+        .who h1 { font-size: 1.25rem; margin: 0; }
+        .who p { margin: 0.15rem 0 0; color: #512bd4; font-weight: 600; font-size: 0.9rem; }
+        .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
         .btn {
             text-decoration: none;
-            background-color: #0078d4;
+            background-color: #512bd4;
             color: white;
-            padding: 12px;
+            padding: 10px 18px;
             border-radius: 6px;
             font-weight: 600;
             transition: background 0.3s, transform 0.2s;
         }
-        .btn:hover {
-            background-color: #005a9e;
-            transform: translateY(-2px);
+        .btn:hover { background-color: #3d1fa3; transform: translateY(-2px); }
+        .link { color: #0078d4; text-decoration: none; font-size: 0.9rem; }
+        .link:hover { text-decoration: underline; }
+        main { max-width: 900px; margin: 1.5rem auto 3rem; padding: 0 1rem; }
+        .page {
+            display: block;
+            width: 100%;
+            height: auto;
+            background: white;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
         }
-        .btn:active { transform: translateY(0); }
-        .role { color: #512bd4; font-weight: 600; margin-bottom: 1.5rem; }
-        .stack { color: #7f8c8d; font-weight: 400; font-size: 0.9rem; }
-        .grid { grid-template-columns: 1fr 1fr; }
-        .links { margin-top: 1.5rem; font-size: 0.9rem; }
-        .links a { color: #0078d4; text-decoration: none; }
-        .btn-pdf { background-color: #5c2d91; }
-        .btn-pdf:hover { background-color: #44206d; }
+        footer { text-align: center; font-size: 0.85rem; color: #7f8c8d; margin-bottom: 2rem; }
+        footer a { color: #7f8c8d; }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Alexis Saleme</h1>
-        <p class="role">Backend Developer .NET<br><span class="stack">C# · ASP.NET Core · Microservicios · Azure · SQL Server</span></p>
-        <p>Select the language of the CV you wish to view:<br>
-		Selecciona el idioma del CV que deseas visualizar:</p>
-        <div class="grid">
-            $botonesHtml
+    <header>
+        <div class="who">
+            <h1>Alexis Saleme</h1>
+            <p>Backend Developer .NET</p>
         </div>
-        <div class="links">
-            <a href="https://www.linkedin.com/in/alexsharp19">LinkedIn</a> ·
-            <a href="https://github.com/AlexSharp19">GitHub</a>
+        <div class="actions">
+            <a class="link" href="https://www.linkedin.com/in/alexsharp19">LinkedIn</a>
+            <a class="link" href="https://github.com/AlexSharp19">GitHub</a>
+            <a class="btn" href="./$pdfName" download="$pdfName">⬇ Descargar CV (PDF)</a>
         </div>
-    </div>
+    </header>
+    <main>
+$imagenesHtml    </main>
+    <footer>
+        <a href="./cv-texto.html">Ver versión en texto</a> · Generado con RenderCV
+    </footer>
 </body>
 </html>
 "@
 
 $htmlContent | Out-File -FilePath "./.static/index.html" -Encoding utf8
-
-Write-Host "------------------------------------------------" -ForegroundColor Green
-Write-Host "Proceso finalizado. Index generado en .static/index.html" -ForegroundColor White
+Write-Host "Listo: .static/index.html, .static/$pdfName y $($paginas.Count) página(s) PNG" -ForegroundColor Green

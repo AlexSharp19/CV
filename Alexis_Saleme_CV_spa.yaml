@@ -12,94 +12,90 @@ cv:
     - network: GitHub
       username: AlexSharp19
   sections:
-    resumen_profesional:
+    perfil_profesional:
       - >
-        Backend Developer con más de 5 años de experiencia en el ecosistema **.NET**, diseñando APIs REST,
-        microservicios y Worker Services para sistemas distribuidos e integraciones empresariales
-        (sector seguros, sector público y logística). Experiencia en mensajería asincrónica y
-        arquitecturas orientadas a eventos con **Azure Service Bus**, modelado y optimización de bases de datos
-        **SQL Server**, y modernización de sistemas legacy (Web Forms, WinForms, VB.NET) hacia .NET moderno.
-        Incorporo desarrollo asistido por IA y agentes (Codex, Cursor, Antigravity, LLMs) para acelerar
-        el análisis de código legacy, la refactorización y la automatización técnica.
+        Backend Developer con más de 5 años de experiencia en **.NET**, especializado en APIs REST, microservicios
+        y Worker Services para sistemas distribuidos e integraciones empresariales en los sectores de seguros,
+        público y logística. Experiencia en mensajería asincrónica y arquitecturas orientadas a eventos con
+        **Azure Service Bus**, optimización de **SQL Server** y modernización de sistemas legacy hacia .NET moderno.
+        Uso desarrollo asistido por IA (Codex, Cursor, Antigravity) para acelerar análisis, refactorización y automatización.
     experiencia:
       - company: PlanIT
         position: .NET Developer
         location: Cliente - Galicia Seguros
         start_date: 2025-07
         end_date: present
-        summary: '*.NET 8, ASP.NET Core, Azure Service Bus, Azure Blob Storage, Redis, SQL Server, CRM Dynamics*'
+        summary: '*.NET 8 · ASP.NET Core · Azure Service Bus · Azure Blob Storage · Redis · SQL Server · CRM Dynamics*'
         highlights:
-          - Diseño y desarrollo de APIs y microservicios en **.NET 8** para la integración y comunicación entre sistemas empresariales distribuidos.
-          - Desarrollo de **Worker Services** que consumen de forma continua tópicos de **Azure Service Bus**, procesando, transformando y distribuyendo mensajes hacia sistemas internos y plataformas de negocio.
-          - Migración y modernización de aplicaciones legacy, integrándolas con **CRM Dynamics** mediante mensajería asincrónica.
-          - Diseño de integraciones entre core systems legacy, CRM y servicios backend con **arquitecturas orientadas a eventos** y patrones de comunicación distribuida.
-          - Implementación de soluciones cloud-native con **Redis** (caching), **Azure Blob Storage** y SQL Server para procesamiento distribuido.
-          - Uso de herramientas de IA y agentes (Codex, Antigravity) para análisis de código legacy, refactorización y automatización técnica.
+          - Diseño y desarrollo APIs y microservicios en **.NET 8** que integran sistemas empresariales distribuidos.
+          - Desarrollo **Worker Services** que consumen de forma continua tópicos de **Azure Service Bus**, transformando y distribuyendo mensajes hacia sistemas internos y plataformas de negocio.
+          - Modernizo aplicaciones legacy y las integro con **CRM Dynamics** mediante mensajería asincrónica y **arquitecturas orientadas a eventos**.
+          - Implemento caching con **Redis** y almacenamiento en **Azure Blob Storage** y SQL Server para procesamiento distribuido.
+          - Aplico agentes de IA (Codex, Antigravity) para analizar y refactorizar código legacy y automatizar tareas técnicas.
       - company: Dicsys
         position: .NET Developer
         location: Argentina
         start_date: 2023-06
         end_date: 2025-07
-        summary: '*ASP.NET Core, Entity Framework Core, Node.js, NestJS, SQL Server, MySQL, AWS*'
+        summary: '*ASP.NET Core · Entity Framework Core · Node.js · NestJS · SQL Server · MySQL · AWS*'
         highlights:
-          - Desarrollo y optimización de APIs RESTful con **ASP.NET Core** y **Entity Framework Core**.
-          - Diseño e implementación de **microservicios** en C# para arquitecturas distribuidas.
-          - Modelado de bases de datos relacionales en SQL Server y MySQL.
-          - Participación activa en code reviews y documentación técnica, en equipos Scrum.
+          - Desarrollé y optimicé APIs RESTful con **ASP.NET Core** y **Entity Framework Core**.
+          - Diseñé e implementé **microservicios** en C# para arquitecturas distribuidas.
+          - Modelé bases de datos relacionales en SQL Server y MySQL.
+          - Participé en code reviews y documentación técnica dentro de equipos Scrum.
       - company: Ministerio de Justicia
         position: .NET Developer
         location: Argentina
         start_date: 2022-07
         end_date: 2024-07
-        summary: '*ASP.NET Core, Dapper, SQL Server, Azure, Azure DevOps*'
+        summary: '*ASP.NET Core · Dapper · SQL Server · Azure · Azure DevOps*'
         highlights:
-          - Desarrollo y optimización de APIs RESTful con **ASP.NET Core** y **Dapper**.
-          - Creación y optimización de consultas SQL de alto rendimiento en **SQL Server**.
+          - Desarrollé y optimicé APIs RESTful con **ASP.NET Core** y **Dapper**.
+          - Escribí y optimicé consultas SQL de alto rendimiento en **SQL Server**.
       - company: Intec Software
         position: .NET Developer
         location: Argentina
         start_date: 2022-08
         end_date: 2023-06
-        summary: '*ASP.NET Core, Entity Framework Core, SQL Server, IIS, GitLab*'
+        summary: '*ASP.NET Core · Entity Framework Core · SQL Server · IIS · GitLab*'
         highlights:
-          - Desarrollo y optimización de APIs RESTful con **ASP.NET Core** y **Entity Framework Core**.
-          - Creación y optimización de consultas SQL en SQL Server.
-          - Configuración y administración de **IIS** para entornos de prueba y producción.
+          - Desarrollé APIs RESTful con **ASP.NET Core** y **Entity Framework Core** sobre SQL Server.
+          - Configuré y administré **IIS** para entornos de prueba y producción.
       - company: Pi Sobre Dos
         position: C# .NET Developer
         location: Argentina
         start_date: 2022-02
         end_date: 2022-08
-        summary: '*C#, .NET, SVN, Jira*'
+        summary: '*C# · .NET · SVN · Jira*'
       - company: GLOBALTECH Software Logístico
         position: Software Developer
         location: Argentina
         start_date: 2021-05
         end_date: 2022-02
-        summary: '*VB6, VB.NET, C#, SQL Server, SVN*'
+        summary: '*VB6 · VB.NET · C# · SQL Server · SVN*'
         highlights:
-          - Mantenimiento y evolución de software logístico sobre VB6, VB.NET y C# con SQL Server.
+          - Mantuve y evolucioné software logístico en VB6, VB.NET y C# sobre SQL Server.
     educacion:
       - institution: Universidad Tecnológica Nacional (UTN)
         area: Técnico Universitario en Programación
         end_date: 2017
     skills:
-      - label: Lenguajes
-        details: C#, SQL, VB.NET, JavaScript, TypeScript, Java, C/C++
       - label: Backend .NET
-        details: .NET 8, ASP.NET Core Web API, Worker Services, Entity Framework Core, Dapper, LINQ, Web Forms, WinForms
-      - label: Arquitectura y Patrones
-        details: Microservicios, APIs REST, Arquitectura orientada a eventos, Mensajería asincrónica, Programación en capas, Integración de sistemas, Modernización de legacy
+        details: C#, .NET 8, ASP.NET Core Web API, Worker Services, Entity Framework Core, Dapper, LINQ
+      - label: Arquitectura
+        details: Microservicios, APIs REST, Arquitectura orientada a eventos, Mensajería asincrónica, Programación en capas, Integración de sistemas
       - label: Cloud y Mensajería
-        details: Azure (Service Bus, Blob Storage), AWS, Redis
+        details: Azure Service Bus, Azure Blob Storage, AWS, Redis
       - label: Bases de Datos
-        details: SQL Server, MySQL, Oracle, MongoDB, Redis
-      - label: Otros Backend
-        details: Node.js, NestJS, TypeORM
+        details: SQL Server (T-SQL), MySQL, Oracle, MongoDB, Redis
+      - label: Legacy y Modernización
+        details: Web Forms, WinForms, VB.NET, VB6, IIS
+      - label: Otras tecnologías
+        details: SQL, TypeScript, JavaScript, Node.js, NestJS, TypeORM
       - label: IA aplicada al desarrollo
         details: Agentes de IA, integración de LLMs (GPT, Claude, Gemini), Codex, Cursor, Antigravity
-      - label: Herramientas y Metodologías
-        details: Git, Azure DevOps, Azure Repos, GitLab, SVN, Jira, IIS, Scrum
+      - label: Herramientas
+        details: Git, Azure DevOps, GitLab, SVN, Jira, Scrum
     certificaciones:
       - bullet: Developing on AWS (AWS)
       - bullet: Power BI
@@ -108,11 +104,12 @@ cv:
       - label: Español
         details: Nativo
       - label: Inglés
-        details: Competencia básica profesional (Limited Working Proficiency)
+        details: Competencia básica profesional
+
 design:
   theme: classic
   page:
-    size: us-letter
+    size: a4
     top_margin: 0.7in
     bottom_margin: 0.7in
     left_margin: 0.7in
