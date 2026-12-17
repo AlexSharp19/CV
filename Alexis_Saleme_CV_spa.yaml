@@ -13,12 +13,24 @@ cv:
       username: AlexSharp19
   sections:
     perfil_profesional:
-      - >
-        Backend Developer con más de 5 años de experiencia en **.NET**, especializado en APIs REST, microservicios
-        y Worker Services para sistemas distribuidos e integraciones empresariales en los sectores de seguros,
-        público y logística. Experiencia en mensajería asincrónica y arquitecturas orientadas a eventos con
-        **Azure Service Bus**, optimización de **SQL Server** y modernización de sistemas legacy hacia .NET moderno.
-        Incorporo agentes de código con IA (Claude Code, Codex) para acelerar el análisis de código legacy, la refactorización y la automatización.
+      - |-
+        Backend .NET Developer con más de 5 años de experiencia. Me especializo en:
+
+        - Diseño e implementación de **APIs RESTful** y servicios web con C# / .NET.
+        - Mantenimiento y modernización de sistemas legacy en .NET C# (Web Forms, WinForms).
+        - Modelado y optimización de bases de datos.
+        - Uso de agentes de IA (Claude Code, Codex, Antigravity) para acelerar el desarrollo, la refactorización de código legacy y la automatización de tareas técnicas.
+    stack:
+      - label: IA y Agentes
+        details: Claude Code, Codex, Antigravity
+      - label: Backend
+        details: C#, ASP.NET / ASP.NET Core, .NET 8, Worker Services, C/C++, Java, Node.js, NestJS
+      - label: Frontend
+        details: HTML, CSS, Bootstrap, Ajax, JavaScript
+      - label: Bases de Datos | ORMs
+        details: SQL Server, MySQL, MongoDB, Oracle, Redis, Entity Framework Core, Dapper, TypeORM
+      - label: Cloud
+        details: Azure (Service Bus, Blob Storage), AWS
     experiencia:
       - company: PlanIT
         position: .NET Developer
@@ -79,23 +91,6 @@ cv:
       - institution: Universidad Tecnológica Nacional (UTN)
         area: Técnico Universitario en Programación
         end_date: 2017
-    skills:
-      - label: Backend .NET
-        details: C#, .NET 8, ASP.NET Core Web API, Worker Services, Entity Framework Core, Dapper, LINQ
-      - label: Arquitectura
-        details: Microservicios, APIs REST, Arquitectura orientada a eventos, Mensajería asincrónica, Programación en capas, Integración de sistemas
-      - label: Cloud y Mensajería
-        details: Azure Service Bus, Azure Blob Storage, AWS, Redis
-      - label: Bases de Datos
-        details: SQL Server (T-SQL), MySQL, Oracle, MongoDB, Redis
-      - label: Legacy y Modernización
-        details: Web Forms, WinForms, VB.NET, VB6, IIS
-      - label: Otras tecnologías
-        details: SQL, TypeScript, JavaScript, Node.js, NestJS, TypeORM
-      - label: IA para desarrollo
-        details: Claude Code, Codex, Cursor, Antigravity (agentes de código y desarrollo asistido por IA)
-      - label: Herramientas
-        details: Git, Azure DevOps, GitLab, SVN, Jira, Scrum
     certificaciones:
       - bullet: Developing on AWS (AWS)
       - bullet: Power BI
