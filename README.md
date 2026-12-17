@@ -27,6 +27,6 @@ pip install "rendercv[full]==2.8"
 
 ## 👨‍💻 Perfil
 Backend Developer con +5 años en **.NET**: APIs REST, microservicios y Worker Services sobre **Azure Service Bus**,
-arquitecturas orientadas a eventos, **SQL Server** y modernización de sistemas legacy, con desarrollo asistido por IA.
+arquitecturas orientadas a eventos, **SQL Server** y modernización de sistemas legacy, con desarrollo asistido por agentes de IA (Claude Code, Codex).
 
 [LinkedIn](https://www.linkedin.com/in/alexsharp19) · [GitHub](https://github.com/AlexSharp19)

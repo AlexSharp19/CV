@@ -18,7 +18,7 @@ cv:
         y Worker Services para sistemas distribuidos e integraciones empresariales en los sectores de seguros,
         público y logística. Experiencia en mensajería asincrónica y arquitecturas orientadas a eventos con
         **Azure Service Bus**, optimización de **SQL Server** y modernización de sistemas legacy hacia .NET moderno.
-        Uso desarrollo asistido por IA (Codex, Cursor, Antigravity) para acelerar análisis, refactorización y automatización.
+        Incorporo agentes de código con IA (Claude Code, Codex) para acelerar el análisis de código legacy, la refactorización y la automatización.
     experiencia:
       - company: PlanIT
         position: .NET Developer
@@ -31,7 +31,7 @@ cv:
           - Desarrollo **Worker Services** que consumen de forma continua tópicos de **Azure Service Bus**, transformando y distribuyendo mensajes hacia sistemas internos y plataformas de negocio.
           - Modernizo aplicaciones legacy y las integro con **CRM Dynamics** mediante mensajería asincrónica y **arquitecturas orientadas a eventos**.
           - Implemento caching con **Redis** y almacenamiento en **Azure Blob Storage** y SQL Server para procesamiento distribuido.
-          - Aplico agentes de IA (Codex, Antigravity) para analizar y refactorizar código legacy y automatizar tareas técnicas.
+          - Uso agentes de código con IA (**Claude Code**, **Codex**) para analizar y refactorizar código legacy y automatizar tareas técnicas, agilizando los tiempos de desarrollo.
       - company: Dicsys
         position: .NET Developer
         location: Argentina
@@ -92,8 +92,8 @@ cv:
         details: Web Forms, WinForms, VB.NET, VB6, IIS
       - label: Otras tecnologías
         details: SQL, TypeScript, JavaScript, Node.js, NestJS, TypeORM
-      - label: IA aplicada al desarrollo
-        details: Agentes de IA, integración de LLMs (GPT, Claude, Gemini), Codex, Cursor, Antigravity
+      - label: IA para desarrollo
+        details: Claude Code, Codex, Cursor, Antigravity (agentes de código y desarrollo asistido por IA)
       - label: Herramientas
         details: Git, Azure DevOps, GitLab, SVN, Jira, Scrum
     certificaciones:
