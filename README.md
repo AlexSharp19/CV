@@ -1,4 +1,4 @@
-# 📄 Alexis Saleme | Backend Developer .NET
+# 📄 Alexis Saleme | Backend Developer .NET / C# & AI | Azure | SQL & NoSQL
 > Currículum como código: generado desde YAML con [RenderCV](https://github.com/rendercv/rendercv) y publicado con GitHub Actions en GitHub Pages.
 
 ![Deploy](https://img.shields.io/github/actions/workflow/status/AlexSharp19/CV/static.yml?branch=main&label=Deploy&style=flat-square)

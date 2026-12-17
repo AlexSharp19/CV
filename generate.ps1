@@ -35,10 +35,10 @@ $htmlContent = @"
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alexis Saleme | Backend Developer .NET - CV</title>
+    <title>Alexis Saleme | Backend Developer .NET / C# &amp; AI | Azure | SQL &amp; NoSQL</title>
     <meta name="description" content="CV de Alexis Saleme, Backend Developer .NET (C#, ASP.NET Core, microservicios, Azure Service Bus, SQL Server).">
-    <meta property="og:title" content="Alexis Saleme | Backend Developer .NET">
-    <meta property="og:description" content="C# · ASP.NET Core · Microservicios · Azure · SQL Server. Descargá el CV en PDF.">
+    <meta property="og:title" content="Alexis Saleme | Backend Developer .NET / C# &amp; AI | Azure | SQL &amp; NoSQL">
+    <meta property="og:description" content="C# · .NET · IA · Azure · SQL Server · NoSQL. Descargá el CV en PDF.">
     <meta property="og:type" content="profile">
     <meta property="og:image" content="https://alexsharp19.github.io/CV/cv_1.png">
     <style>
@@ -94,7 +94,7 @@ $htmlContent = @"
     <header>
         <div class="who">
             <h1>Alexis Saleme</h1>
-            <p>Backend Developer .NET</p>
+            <p>Backend Developer .NET / C# &amp; AI | Azure | SQL &amp; NoSQL</p>
         </div>
         <div class="actions">
             <a class="link" href="https://www.linkedin.com/in/alexsharp19">LinkedIn</a>
