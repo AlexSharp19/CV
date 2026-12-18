@@ -125,10 +125,10 @@ design:
       connections: Source Sans 3
       section_titles: Source Sans 3
     font_size:
-      body: 11pt
+      body: 12pt
       name: 30pt
-      headline: 11pt
-      connections: 11pt
+      headline: 12pt
+      connections: 12pt
       section_titles: 1.4em
     small_caps:
       name: false
@@ -206,7 +206,7 @@ design:
         DATE
     normal_entry:
       main_column: |-
-        **NAME**
+        #text(size: 14pt, weight: "bold", "NAME")
         SUMMARY
         HIGHLIGHTS
       date_and_location_column: |-
@@ -214,7 +214,7 @@ design:
         DATE
     experience_entry:
       main_column: |-
-        **COMPANY**, POSITION
+        #text(size: 14pt, weight: "bold", "COMPANY"), POSITION
         SUMMARY
         HIGHLIGHTS
       date_and_location_column: START_DATE – END_DATE
