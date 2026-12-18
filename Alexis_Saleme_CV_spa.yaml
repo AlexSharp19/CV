@@ -33,8 +33,7 @@ cv:
         details: Azure (Service Bus, Blob Storage), AWS
     experiencia:
       - company: PlanIT
-        position: .NET Developer
-        location: Cliente - Galicia Seguros
+        position: .NET Developer (cliente Galicia Seguros)
         start_date: 2025-07
         end_date: present
         summary: '*.NET 8 · .NET 10 · ASP.NET Core · Azure Service Bus · Azure Blob Storage · Redis · SQL Server · CRM Dynamics*'
@@ -46,7 +45,6 @@ cv:
           - Uso agentes de código con IA (**Claude Code**, **Codex**) para analizar y refactorizar código legacy y automatizar tareas técnicas, agilizando los tiempos de desarrollo.
       - company: Dicsys
         position: .NET Developer
-        location: Argentina
         start_date: 2023-06
         end_date: 2025-07
         summary: '*ASP.NET Core · Entity Framework Core · Node.js · NestJS · SQL Server · MySQL · AWS*'
@@ -57,7 +55,6 @@ cv:
           - Participé en code reviews y documentación técnica dentro de equipos Scrum.
       - company: Ministerio de Justicia
         position: .NET Developer
-        location: Argentina
         start_date: 2022-07
         end_date: 2024-07
         summary: '*ASP.NET Core · Dapper · SQL Server · Azure · Azure DevOps*'
@@ -66,7 +63,6 @@ cv:
           - Escribí y optimicé consultas SQL de alto rendimiento en **SQL Server**.
       - company: Intec Software
         position: .NET Developer
-        location: Argentina
         start_date: 2022-08
         end_date: 2023-06
         summary: '*ASP.NET Core · Entity Framework Core · SQL Server · IIS · GitLab*'
@@ -75,13 +71,11 @@ cv:
           - Configuré y administré **IIS** para entornos de prueba y producción.
       - company: Pi Sobre Dos
         position: C# .NET Developer
-        location: Argentina
         start_date: 2022-02
         end_date: 2022-08
         summary: '*C# · .NET · SVN · Jira*'
       - company: GLOBALTECH Software Logístico
         position: Software Developer
-        location: Argentina
         start_date: 2021-05
         end_date: 2022-02
         summary: '*VB6 · VB.NET · C# · SQL Server · SVN*'
@@ -181,7 +175,7 @@ design:
     side_space: 0.2cm
     space_between_columns: 0.1cm
     allow_page_break: false
-    short_second_row: true
+    short_second_row: false
     degree_width: 1cm
     summary:
       space_above: 0cm
@@ -223,15 +217,13 @@ design:
         **COMPANY**, POSITION
         SUMMARY
         HIGHLIGHTS
-      date_and_location_column: |-
-        LOCATION
-        DATE
+      date_and_location_column: START_DATE – END_DATE
     publication_entry:
       main_column: |-
         **TITLE**
         SUMMARY
         AUTHORS
         URL (JOURNAL)
-      date_and_location_column: DATE
+      date_and_location_column: START_DATE – END_DATE
 locale:
   language: spanish
