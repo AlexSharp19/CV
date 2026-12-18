@@ -127,7 +127,7 @@ design:
     font_size:
       body: 12pt
       name: 30pt
-      headline: 12pt
+      headline: 15pt
       connections: 12pt
       section_titles: 1.4em
     small_caps:
