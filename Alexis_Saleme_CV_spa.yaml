@@ -74,13 +74,18 @@ cv:
         start_date: 2022-02
         end_date: 2022-08
         summary: '*C# · .NET · SVN · Jira*'
+        highlights:
+          - Desarrollé procesos de **web scraping** en C# / .NET para la extracción y procesamiento automatizado de datos desde sitios web.
       - company: GLOBALTECH Software Logístico
         position: Software Developer
         start_date: 2021-05
         end_date: 2022-02
         summary: '*VB6 · VB.NET · C# · SQL Server · SVN*'
         highlights:
-          - Mantuve y evolucioné software logístico en VB6, VB.NET y C# sobre SQL Server.
+          - Mantuve y evolucioné el producto principal de la empresa, un **sistema WMS** (gestión de almacenes) desarrollado en **VB6**.
+          - Mantuve y evolucioné una aplicación en **VB.NET** para depósitos logísticos, utilizada por los operarios de picking en todo el circuito de preparación de pedidos, integrada con el WMS a través de una base de datos compartida.
+          - Desarrollé y mantuve módulos personalizados en **C#** a medida de las necesidades de cada cliente.
+          - Brindé soporte a tickets productivos, analizando y resolviendo incidencias sobre bases de datos **SQL Server**.
     educación:
       - name: Universidad Tecnológica Nacional · UTN
         summary: Técnico Universitario en Programación
