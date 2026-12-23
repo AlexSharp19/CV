@@ -67,6 +67,7 @@ cv:
         end_date: 2023-06
         summary: '*ASP.NET Core · Entity Framework Core · SQL Server · IIS · GitLab*'
         highlights:
+          - Realicé desarrollos a medida para **ERP Plataforma**, el producto principal de la empresa, adaptándolo a los requerimientos de cada cliente.
           - Desarrollé APIs RESTful con **ASP.NET Core** y **Entity Framework Core** sobre SQL Server.
           - Configuré y administré **IIS** para entornos de prueba y producción.
       - company: Pi Sobre Dos
